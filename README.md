@@ -27,7 +27,7 @@ The links here point to current guides. Use the revisions you’ve accepted for 
 
 ## Working memory
 
-Keep each project’s brief, decisions, evidence and checkpoint in its [working home](https://github.com/benohanlon/ooda-harness/blob/main/roles/ROLE-TEMPLATE.md#work-repository-readme). Link back to the accountable role there. When two roles share a commitment, point both to the same decision.
+Keep each project’s brief, decisions, evidence and checkpoint in its [working home](https://github.com/benohanlon/ooda-harness/blob/main/roles/ROLE-TEMPLATE.md#work-repository-readme). Name the accountable person or link to the role responsible. When two roles share a commitment, point both to the same decision.
 
 | Project | Accountable owner | Working home and latest checkpoint |
 | --- | --- | --- |
