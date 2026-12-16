@@ -1,30 +1,48 @@
 # Sovereign Harness template
 
-[Use this template](https://github.com/benohanlon/sovereign-harness-template/generate) to create a repository named `sovereign-harness-<username>`. Select **Private** before adding your information.
+[Use this template](https://github.com/benohanlon/sovereign-harness-template/generate) to create `sovereign-harness-<username>`. **Select Private** and check the visibility of your copy before adding personal information. Keep credentials outside Git.
 
-In your private copy, start with [your profile](sovereign.md). Record the goals, preferences and context you want your AI to carry between assignments. List your chosen roles and working homes below. Keep credentials outside Git.
+[OODA](https://github.com/benohanlon/ooda-harness) supplies the roles, skills and methods. Your private copy tells your AI what matters to you, which roles you’ve chosen and where to pick up the work.
+
+## Start here
+
+1. In [sovereign.md](sovereign.md), write what you’re working towards and which decisions you want to make yourself.
+2. Follow the [setup guide](https://github.com/benohanlon/ooda-harness/blob/main/docs/getting-started.md#choose-your-path) to connect your copy and [record the revision](#shared-foundation) you use. Check that a fresh chat can find [your instructions](AGENTS.md) and read your profile.
+3. Start with [one role](#chosen-team) and [one project](#working-memory). You can also work directly with your AI and leave the team empty.
 
 ## Shared foundation
 
-- Accepted OODA revision: [full commit SHA, once selected]
-- Installation and recovery record: [private location of your runtime binding, verified revision and rollback instructions]
+- Accepted OODA revision: [Source and full commit SHA]
+- Installation and recovery record: [Private link to the installed revision, loading instructions, local changes and rollback steps]
+
+The links here point to current guides. Use the revisions you’ve accepted for actual work. Updating OODA leaves each role’s selection in place until you choose to change it.
 
 ## Chosen team
 
-Pick a role from the [shared role catalogue](https://github.com/benohanlon/ooda-harness/blob/main/ROLES.md) or [browse the profile packs](https://sovereignharness.io/#profile-packs). Record a role here when you choose it. Its private sleeve holds the goals, context and decisions specific to your use of that role.
+[Browse the profile packs](https://sovereignharness.io/#profile-packs) or [choose a role](https://github.com/benohanlon/ooda-harness/blob/main/ROLES.md). Copy the [role sleeve](https://github.com/benohanlon/ooda-harness/blob/main/roles/ROLE-TEMPLATE.md#sovereign-role-sleeve) into a private note. Describe what the role owns, how you’ll judge its work and when it needs your approval. Link it to the current brief.
 
-| Chosen role | Shared role definition and selected revision | Private sleeve and current brief |
+| Role and status | Shared definition and revision | Private sleeve and current brief |
 | --- | --- | --- |
-| [Role] | [Link and full commit SHA] | [Private location] |
+| [Function · proposed or active] | [Link and full commit SHA] | [Private links] |
 
 ## Working memory
 
-| Project | Owner | Where to resume |
+Keep each project’s brief, decisions, evidence and checkpoint in its [working home](https://github.com/benohanlon/ooda-harness/blob/main/roles/ROLE-TEMPLATE.md#work-repository-readme). Name the accountable person or link to the role responsible. When two roles share a commitment, point both to the same decision.
+
+| Project | Accountable owner | Working home and latest checkpoint |
 | --- | --- | --- |
-| [Project] | [Person or role] | [Link to brief, decisions, evidence and latest checkpoint] |
+| [Project] | [Person or role] | [Private links] |
 
-For recurring work, record its schedule and owner with the role that runs it. Keep original evidence in its project home and link back to it when recording a lesson.
+**Try a handover.** Record a decision, your reasoning, who acts next and when. Link the note in the table above. Open a fresh chat in the same project and ask, *“What did we decide about [project], why, and whose move is it? When should we revisit it? Show me the source.”* [Try the Northbank example](https://github.com/benohanlon/ooda-harness/blob/main/docs/pilot-handbook.md#pick-up-where-you-left-off).
 
-The [OODA Harness](https://github.com/benohanlon/ooda-harness) provides reusable roles, skills and methods. Follow the [setup guide](https://github.com/benohanlon/ooda-harness/blob/main/docs/getting-started.md) to connect your private copy. The [private home guide](https://github.com/benohanlon/ooda-harness/blob/main/docs/private-harness-template.md) explains how to extend it as your team grows.
+## As your team grows
 
-The starter files use the [MIT licence](LICENSE). Your personal context belongs in your private copy.
+Add private links here as you need them. When a directory needs its own page, move it there and link back to it from this map. The [private home guide](https://github.com/benohanlon/ooda-harness/blob/main/docs/private-harness-template.md) covers project ownership, stakeholder maps and report feedback.
+
+- Projects and shared commitments — [Project directory and who coordinates decisions across roles]
+- Methods and experience — [Private skills, source lists and cases worth returning to, with a note on when to use them]
+- [Reminders](https://github.com/benohanlon/ooda-harness/blob/main/skills/reminders/SKILL.md) — [One private list for follow-ups]
+- [Scheduled work](https://github.com/benohanlon/ooda-harness/blob/main/README.md#copyable-scheduled-assignment) — [Job directory, with each entry linked from its owning role]
+- [Report Log](https://github.com/benohanlon/ooda-harness/blob/main/docs/operating-contract.md#report-log) — [One index of dated reports and feedback]
+
+[OODA Harness Map](https://github.com/benohanlon/ooda-harness/blob/main/HARNESS-MAP.md) · [Setup and recovery](https://github.com/benohanlon/ooda-harness/blob/main/docs/getting-started.md) · [Starter files under the MIT licence](LICENSE)
